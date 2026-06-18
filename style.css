@@ -1,0 +1,61 @@
+* {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: #0f172a;
+      }
+      h1 {
+        text-align: center;
+      }
+      .hero {
+        padding: 10px 0px;
+      }
+      .container {
+        max-width: 800px;
+        margin: 13px auto;
+        background-color: #fdf2f8;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px 0;
+      }
+      .productRow:hover {
+        background-color: bisque;
+      }
+      .productRow {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: 1px solid black;
+        padding: 10px;
+        margin: 10px 0px;
+        border-radius: 5px;
+      }
+      button {
+        background-color: rgb(106, 106, 255);
+        padding: 5px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        color: white;
+        border: none;
+      }
+      button:hover {
+        background-color: blue;
+      }
+      .productsContainer:hover {
+      }
+      .feedBack {
+        text-align: right;
+        position: fixed;
+        right: 140px;
+        color: white;
+        margin: 10px;
+
+        padding: 10px;
+      }
+      #total {
+        text-align: right;
+      }
+      #total {
+        margin: 0px 20px;
+      }
